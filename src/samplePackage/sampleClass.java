@@ -6,6 +6,7 @@ public class sampleClass {
 		System.out.println("Hello Jenkins");
 	    System.out.println("Hello Git");
 	    System.out.println("Hello Eclipse");
+	    System.out.println("Thanks");
 	}
 
 }
